@@ -14,7 +14,7 @@ Lister (WLX) plugin for Total Commander: VCF/vCard contacts as a list and a card
 
 ## Русский
 
-**VCFLister** — плагин Lister (WLX) для [Total Commander](https://www.ghisler.com/): удобный просмотр контактов из файлов **VCF/vCard**. Список контактов слева, карточка выделенного контакта справа.
+**VCFLister** — плагин Lister (WLX) для [Total Commander](https://www.ghisler.com/). Показывает контакты из файлов VCF/vCard: список слева, карточка выбранного контакта справа.
 
 ### Возможности
 
@@ -34,8 +34,8 @@ Lister (WLX) plugin for Total Commander: VCF/vCard contacts as a list and a card
 - Сложные vCard (Apple, OPPO и др.): X-ABLABEL, социальные профили, связанные имена, альтернативные даты, Android Custom Events и т.д. Метки приклеиваются к полям, без сырого «Label: _$!<...>!$_».
 - Все контакты показываются, включая пустые (отмечены «(пустая карточка)»).
 - Кодировки: UTF-8 с BOM и без, Windows-1251, символы по `CHARSET` в quoted-printable.
-- Стабильное переключение плагинов и режимов просмотра, даже после клика в данные.
-- Очистка полей (N, ADR без лишних `;`), надёжная работа с фото и фокусом.
+- Переключение плагинов и режимов просмотра работает и после клика в данные.
+- Лишние `;` в полях N и ADR убираются.
 
 ### Требования
 
@@ -105,7 +105,7 @@ Apache License 2.0 — см. [LICENSE.txt](LICENSE.txt).
 
 ## English
 
-**VCFLister** is a Lister (WLX) plugin for [Total Commander](https://www.ghisler.com/) for comfortable viewing of contacts in **VCF/vCard** files. The contact list is on the left, the card of the selected contact on the right.
+**VCFLister** is a Lister (WLX) plugin for [Total Commander](https://www.ghisler.com/). It shows contacts from VCF/vCard files: the list on the left, the card of the selected contact on the right.
 
 ### Features
 
@@ -125,8 +125,8 @@ Apache License 2.0 — см. [LICENSE.txt](LICENSE.txt).
 - Complex vCards (Apple, OPPO, etc.): X-ABLABEL, social profiles, related names, alternate dates, Android Custom Events, etc. Labels are attached to the fields, without the raw "Label: _$!<...>!$_".
 - All contacts are shown, including empty ones (marked "(пустая карточка)").
 - Encodings: UTF-8 with and without BOM, Windows-1251, `CHARSET`-aware quoted-printable.
-- Stable switching between plugins and view modes, even after a click in the data.
-- Field cleanup (N, ADR without extra `;`), reliable work with photos and focus.
+- Switching between plugins and view modes works even after a click in the data.
+- Extra `;` are removed from the N and ADR fields.
 
 ### Requirements
 
